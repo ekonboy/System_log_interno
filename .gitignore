@@ -1,0 +1,12 @@
+# Datos locales
+/db/
+/.vscode/
+
+# Archivos temporales de SQLite, por si cambia la ubicación
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
